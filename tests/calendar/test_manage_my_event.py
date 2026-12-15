@@ -21,7 +21,7 @@ async def test_manage_my_event_schema():
     assert tool.name == "manage_event_as_organizer", f"Tool name should be 'manage_event_as_organizer', got '{tool.name}'"
     print(f"   ✓ Tool name: {tool.name}")
 
-    schema = tool.inputSchema
+    schema = tool.input_schema
     assert schema["type"] == "object", "Schema should be an object"
     print("   ✓ Schema type: object")
 

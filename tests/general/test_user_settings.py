@@ -23,7 +23,7 @@ async def test_user_settings_tool_schema():
     assert tool.name == "user_settings", f"Tool name should be 'user_settings', got '{tool.name}'"
     print(f"   ✓ Tool name: {tool.name}")
     
-    schema = tool.inputSchema
+    schema = tool.input_schema
     assert schema["type"] == "object", "Schema should be an object"
     print("   ✓ Schema type: object")
     
